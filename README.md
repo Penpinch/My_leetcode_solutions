@@ -23,3 +23,4 @@
 | 392 | Is Subsequence | C | 0 | 8.36 | Easy |
 | 404 | Sum Of Left Leaves | C | 0 | 10.00 | Easy |
 | 412 | Fizz Buzz | C <br> Python 3 | 3 <br> 0 | 11.07 <br> 18.26 | Easy |
+| 496 | Next Greater Element I | C | 5 | 11.36 | Easy |
